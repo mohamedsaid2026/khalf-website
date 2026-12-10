@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-SITE-URL/</loc><priority>1.0</priority></url>
-  <url><loc>https://YOUR-SITE-URL/stories.html</loc><priority>0.8</priority></url>
-  <url><loc>https://YOUR-SITE-URL/videos.html</loc><priority>0.8</priority></url>
-  <url><loc>https://YOUR-SITE-URL/senpai.html</loc><priority>0.8</priority></url>
-  <url><loc>https://YOUR-SITE-URL/about.html</loc><priority>0.6</priority></url>
+  <url><loc>https://mohamedsaid2026.github.io/khalf-website/</loc><priority>1.0</priority></url>
+  <url><loc>https://mohamedsaid2026.github.io/khalf-website/stories.html</loc><priority>0.8</priority></url>
+  <url><loc>https://mohamedsaid2026.github.io/khalf-website/videos.html</loc><priority>0.8</priority></url>
+  <url><loc>https://mohamedsaid2026.github.io/khalf-website/senpai.html</loc><priority>0.8</priority></url>
+  <url><loc>https://mohamedsaid2026.github.io/khalf-website/about.html</loc><priority>0.6</priority></url>
 </urlset>
